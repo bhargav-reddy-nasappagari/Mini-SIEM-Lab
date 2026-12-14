@@ -17,6 +17,8 @@ class ElasticClient:
 
     def __init__(self):
 
+        Config.validate()
+
         scheme = "https" if Config.USE_SSL else "http"
 
         self.client = Elasticsearch(
