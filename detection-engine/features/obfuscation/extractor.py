@@ -12,7 +12,7 @@ from __future__ import annotations
 from typing import Any
 
 from .encoding import EncodingAnalyzer
-from .complexity import ComplexityAnalyzer
+from .statistical_complexity import ComplexityAnalyzer
 from .powershell.semantic_analyser import (
     PowerShellSemanticAnalyzer
 )
